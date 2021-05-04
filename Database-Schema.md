@@ -2,13 +2,12 @@
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
-| firstName      | varchar   | not null              |
-| lastName       | varchar   | not null              |
-| hashedPassword | varchar   | not null              |
-| isVendor       | boolean   | not null              |
+| name           | varchar   | not null              |
 | companyName    | varchar   | not null              |
+| isVendor       | boolean   | not null              |
 | summary        | varchar   | not null              |
 | emailAddress   | varchar   | not null, unique      |
+| hashedPassword | varchar   | not null              |
 
 ## Meetings
 | column name | data type | details               |
@@ -17,7 +16,7 @@
 | sendUserId  | integer   | not null, foreign key |
 | recUserId   | integer   | not null, foreign key |
 | message     | varchar   | not null              |
-| approved    | boolean   | not null              |
+| accepted    | boolean   | not null              |
 * sendUserId, recUserId references Users table
 <!-- | topicId     | integer   | not null, foreign key | --!>
 <!-- * topicId references Topics table --!>
