@@ -9,6 +9,7 @@
   - Summary
   - Vendor/Buyer designation
   - Email Address
+  - Password
 
 ## 2. View own Profile
 - Clicking the Profile button in the navbar renders a modal/div to view and edit profile info
