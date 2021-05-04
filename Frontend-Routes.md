@@ -1,7 +1,7 @@
 # Routes that the user can interact with
 
 ## /
-### Unprotected Home page
+### Unprotected Home page (only unprotected route)
 - This page displays a nav bar (logo, Sign In) & intro component
 - GET /
 ### Protected Home page
