@@ -3,19 +3,12 @@
 ## 1. Auth
 - Both Buyers and Vendors can sign up, log in, and log out, use a demo login, and cannot access any features without logging in.
 - Logging in requires email and password
-### Vendor Sign Up
+### Profile Info
 - First Name
 - Last Name
 - Company Name
 - Summary
-- Vendor designation
-
-### Buyer Sign Up
-- First Name
-- Last Name
-- Company Name
-- Summary
-- Buyer designation
+- Vendor/Buyer designation
 
 ## 2. View own Profile
 - Clicking the Profile button in the navbar renders a modal/div to view and edit profile info
