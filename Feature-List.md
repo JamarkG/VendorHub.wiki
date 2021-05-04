@@ -34,7 +34,7 @@
 ## 1. Accept/Deny Meeting Requests
 - When viewing Meeting Requests in your private profile, each request has 'Accept' and 'Deny' buttons.
 - After clicking, the status of the message will change accordingly and show in both profiles when they view their own profile.
-
+<!--
 ## 2. Calendly
 
 - When accepting meetings, users can select time window(s) to have the meeting. 
@@ -46,4 +46,4 @@
 
 ## 4. OAuth
 
-- Users can login with their LinkedIn profile.
+- Users can login with their LinkedIn profile. --!>
