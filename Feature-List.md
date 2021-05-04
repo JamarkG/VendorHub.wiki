@@ -18,7 +18,9 @@
 - Form will appear on protected home route
 - Results will display below on same page with real-time filtering
 
-## 4. Both Vendors and Buyers can click one another's profile to view it
+# BONUS Feature List
+
+## 1. Both Vendors and Buyers can click one another's profile to view it
 
 - Vendor profile viewing own profile
 - - Editable Company name
@@ -46,27 +48,25 @@
 - - Summary
 - - Meeting Request Form
 
-# BONUS Feature List
-
-## 1. Send/Receive Meeting Requests
+## 2. Send/Receive Meeting Requests
 
 - Vendors and Buyers can fill out and send a Meeting Request Form from the profile page of the person they're sending it to.
 - Meeting Requests are displayed in the user's private profile.
 
-## 2. Accept/Deny Meeting Requests
+## 3. Accept/Deny Meeting Requests
 
 - When viewing Meeting Requests in your private profile, each request has 'Accept' and 'Deny' buttons.
 - Accepting will open up a private chat to exchange details.
 
-## 3. Calendly
+## 4. Calendly
 
 - When accepting meetings, users can select time window(s) to have the meeting. 
 - Users that sent an accepted meeting request will pick an approved time window.
 
-## 4. Zoom
+## 5. Zoom
 
 - When a meeting time is confirmed, a zoom link is exchanged between Buyer and Vendor. 
 
-## 5. OAuth
+## 6. OAuth
 
 - Users can login with their LinkedIn profile.
