@@ -14,10 +14,7 @@
 ## /api/profiles/:id
 - GET 
 - POST
-
-## /api/myprofile
-- GET
 - PUT
 
-## /api/search?=<term/topic>
+## /api/search?=<term>
 - GET
