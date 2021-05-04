@@ -1,70 +1,55 @@
 # MVP Feature List
 
 ## 1. Auth
+- Both Buyers and Vendors can sign up, log in, and log out, use a demo login, and cannot access any features without logging in.
+- Logging in requires email and password
+### Vendor Sign Up
+- First Name
+- Last Name
+- Company Name
+- Summary
+- Vendor designation
 
-### Vendor: new account creation, log in, log out, and guest/demo login
-- Vendors can sign up, log in, and log out. One company one profile.
-- Vendors can use a demo log in to try the site.
-- Vendors can't use any features without logging in.
-
-### Buyer: new account creation, log in, log out, and guest/demo login
-- Buyers can sign up, log in, and log out.
-- Buyers can use a demo log in to try the site.
-- Buyers can't use any features without logging in.
-- Buyer profiles 
+### Buyer Sign Up
+- First Name
+- Last Name
+- Company Name
+- Summary
+- Buyer designation
 
 ## 2. View own Profile
-- On all screens, in the navbar, there is a Profile button that will take the user to a page to view and edit their own profile
-- Vendor profile viewing own profile
-  - Editable Company name
-  - Editable summary
-  - Sent Meeting Requests
-  - Received Meeting Requests
-- Buyer profile viewing own profile
-  - Editable company name
-  - Editable summary
-  - Editable tag list of interested topics
-  - Sent Meeting Requests
-  - Received Meeting Requests
+- Clicking the Profile button in the navbar renders a modal/div to view and edit profile info
+- Can see list of meeting requests with current status of accepted / not accepted
 
-## 3. Both Vendors and Buyers can use filter form to search for one another
-
+## 3. Both Vendors and Buyers can use search bar to search for one another
 - Form will appear on protected home route
 - Results will display below on same page with real-time filtering
 
 ## 4. Both Vendors and Buyers can click one another's profile to view it
-
-- Vendor profile as seen by Buyer
-  - Company Name
-  - Summary
-  - Meeting Request Form
-- Buyer Profile as seen by Vendor
-  - Company Name
-  - Tag list of interested topics
-  - Summary
-  - Meeting Request Form
+- First Last (name)
+- Company Name
+- Summary
+- Meeting Request Form
 
 ## 5. Send/Receive Meeting Requests
-
-- Vendors and Buyers can fill out and send a Meeting Request Form from the profile page of the person they're sending it to.
+- When viewing another's profile, user can input message and click 'Request Meeting' to send a meeting request.
 - Meeting Requests are displayed in the user's private profile.
-
-## 6. Accept/Deny Meeting Requests
-
-- When viewing Meeting Requests in your private profile, each request has 'Accept' and 'Deny' buttons.
-- Accepting will open up a private chat to exchange details.
 
 # BONUS Feature List
 
-## 1. Calendly
+## 1. Accept/Deny Meeting Requests
+- When viewing Meeting Requests in your private profile, each request has 'Accept' and 'Deny' buttons.
+- After clicking, the status of the message will change accordingly and then show that status in both profiles
+
+## 2. Calendly
 
 - When accepting meetings, users can select time window(s) to have the meeting. 
 - Users that sent an accepted meeting request will pick an approved time window.
 
-## 2. Zoom
+## 3. Zoom
 
 - When a meeting time is confirmed, a zoom link is exchanged between Buyer and Vendor. 
 
-## 3. OAuth
+## 4. OAuth
 
 - Users can login with their LinkedIn profile.
