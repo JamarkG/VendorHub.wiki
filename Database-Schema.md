@@ -16,16 +16,16 @@
 | id          | integer   | not null, primary key |
 | sendUserId  | integer   | not null, foreign key |
 | recUserId   | integer   | not null, foreign key |
-| topicId     | integer   | not null, foreign key |
+<!-- | topicId     | integer   | not null, foreign key | --!>
 | message     | varchar   | not null              |
 * sendUserId, recUserId references Users table
-* topicId references Topics table
+<!-- * topicId references Topics table --!>
 
-## Topics
+<!-- ## Topics
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| name        | varchar   | not null              |
+| name        | varchar   | not null              | --!>
 
 <!-- ## Messages
 | column name | data type | details               |
