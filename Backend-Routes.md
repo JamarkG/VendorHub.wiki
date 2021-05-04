@@ -16,13 +16,11 @@
 
 ## /profiles/:id
 - GET 
+- POST
 
 ## /myprofile
 - GET
 - PUT
-
-## /mymeetings
-- GET
 
 ## /search?=<term/topic>
 - GET
