@@ -5,6 +5,7 @@
 | firstName      | varchar   | not null              |
 | lastName       | varchar   | not null              |
 | hashedPassword | varchar   | not null              |
+| isVendor       | boolean   | not null              |
 | company        | varchar   | not null              |
 | summary        | varchar   | not null              |
 | emailAddress   | varchar   | not null, unique      |
