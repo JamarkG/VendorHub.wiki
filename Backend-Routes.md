@@ -3,29 +3,29 @@
 ## /
 - GET /
 
-## /signup
+## /api/signup
 - GET
 - POST
 
-## /login
+## /api/login
 - GET
 - POST
 
-## /profiles
+## /api/profiles
 - GET
 
-## /profiles/:id
+## /api/profiles/:id
 - GET 
 - POST
 
-## /myprofile
+## /api/myprofile
 - GET
 - PUT
 
-## /meetings 
+## /api/meetings 
 - GET
 - POST
 - PUT
 
-## /search?=<term/topic>
+## /api/search?=<term/topic>
 - GET
