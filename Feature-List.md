@@ -16,7 +16,7 @@
 ## 2. View own Profile
 - On all screens, in the navbar, there is a Profile button that will take the user to a page to view and edit their own profile
 - Vendor profile viewing own profile
-- - Editable Company name
+  - Editable Company name
 - - Editable summary
 - - Sent Meeting Requests
 - - Received Meeting Requests
