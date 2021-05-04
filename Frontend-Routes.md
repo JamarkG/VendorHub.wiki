@@ -1,41 +1,44 @@
 # Routes that the user can interact with
 
-## GET /
+## /
 ### Unprotected Home page
 - This page displays a nav bar (logo, Sign In) & intro component
-
-## GET /
+- GET /
 ### Protected Home page
 - This page displays a nav bar, filter form, search results
+- GET /
 
-## GET /signup
+## /signup
 ### Sign up page
 - This modal displays a signup form
+- GET /signup
+- POST /signup
 
-## POST / signup
-### Signs up user based on form info
-
-## GET /login
+## /login
 ### Log in form page
 - This modal displays a log in form page
+- GET, POST
 
-## POST /login
-### Logs in a user based on form info
-
-## GET /profiles
+## /profiles
 ### Displays a list of all profiles
-This page displays a form with which a logged-in user can craft a new post, as well as a navigation bar with login/signup, logout buttons
+- This page displays a form with which a logged-in user can craft a new post, as well as a navigation bar with login/signup, logout buttons
 and a search bar.
+- GET
 
-## GET /profiles/:id
+## /profiles/:id
 ### Displays a modal with the clicked profile
 - This page displays an individual profile with associated info as a modal on top of the search results.
+- GET 
 
-## GET /myprofile
+## /myprofile
 ### Displays a modal with the logged-in user's profile info as editable
+- GET
+- PUT
 
-## GET /mymeetings
+## /mymeetings
 ### As part of the profile page for a logged-in user, this section will display the sent, received and confirmed meeting requests
+- GET
 
-## GET /search?=<term/topic>
+## /search?=<term/topic>
 ### Displays the search results based on what the user searched, which could be a topic, company name, or word in summary.
+- GET
