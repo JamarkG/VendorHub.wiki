@@ -17,15 +17,15 @@
 - On all screens, in the navbar, there is a Profile button that will take the user to a page to view and edit their own profile
 - Vendor profile viewing own profile
   - Editable Company name
-- - Editable summary
-- - Sent Meeting Requests
-- - Received Meeting Requests
+  - Editable summary
+  - Sent Meeting Requests
+  - Received Meeting Requests
 - Buyer profile viewing own profile
-- - Editable company name
-- - Editable summary
-- - Editable tag list of interested topics
-- - Sent Meeting Requests
-- - Received Meeting Requests
+  - Editable company name
+  - Editable summary
+  - Editable tag list of interested topics
+  - Sent Meeting Requests
+  - Received Meeting Requests
 
 ## 3. Both Vendors and Buyers can use filter form to search for one another
 
@@ -35,14 +35,14 @@
 ## 4. Both Vendors and Buyers can click one another's profile to view it
 
 - Vendor profile as seen by Buyer
-- - Company Name
-- - Summary
-- - Meeting Request Form
+  - Company Name
+  - Summary
+  - Meeting Request Form
 - Buyer Profile as seen by Vendor
-- - Company Name
-- - Tag list of interested topics
-- - Summary
-- - Meeting Request Form
+  - Company Name
+  - Tag list of interested topics
+  - Summary
+  - Meeting Request Form
 
 ## 5. Send/Receive Meeting Requests
 
