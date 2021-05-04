@@ -11,8 +11,8 @@
 - GET
 - POST
 
-## /api/profiles
-- GET
+<! -- ## /api/profiles
+- GET --!>
 
 ## /api/profiles/:id
 - GET 
@@ -22,10 +22,10 @@
 - GET
 - PUT
 
-## /api/meetings 
+<!-- ## /api/meetings 
 - GET
 - POST
-- PUT
+- PUT--!>
 
 ## /api/search?=<term/topic>
 - GET
