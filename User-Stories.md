@@ -44,8 +44,7 @@ While on any page of the site:
 ## 3. Request Meeting
 
 ### Send Meeting Requests
-- As a logged in user on someone else's profile page, I want to be able to click a request meeting button and have my request sent to the other user to be displayed in their profile. 
+- As a logged in user on someone else's profile page, I want to be able to click a request meeting button and have my meeting request sent to the other user to be displayed in their private profile. 
 
 ### Display Meeting Requests
-- After clicking the button, the meeting request will be displayed in my profile under 'Sent'.
-- After clicking the button, the meeting request will be displayed in the requested user's profile under 'Received'
+- As a logged in user on my own profile page, I want all of my meeting requests to be displayed.
