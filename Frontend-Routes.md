@@ -3,21 +3,13 @@
 ## /
 ### Unprotected Home page (only unprotected route)
 - This page displays a nav bar (logo, Sign In) & intro component
+- Sign Up button displays modal with signup form
+- Log In button displays a log in form page
 ### Protected Home page
-- This page displays a nav bar, filter form, search results
-
-## /signup
-### Sign up page
-- This modal displays a signup form
-
-## /login
-### Log in form page
-- This modal displays a log in form page
-
-## /profiles
-### List of profiles page
-- This page displays a form with which a logged-in user can craft a new post, as well as a navigation bar with login/signup, logout buttons
-and a search bar.
+- This page displays 3 components:
+  - a nav bar
+  - filter form
+  - profile list / search results
 
 ## /profiles/:id
 ### Modal/hidden div
