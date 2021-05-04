@@ -7,8 +7,6 @@
 | hashedPassword | varchar   | not null              |
 | company        | varchar   | not null              |
 | summary        | varchar   | not null              |
-| url            | varchar   | not null              |
-| LinkedIn       | varchar   | unique                |
 | emailAddress   | varchar   | not null, unique      |
 
 ## Meetings
@@ -27,7 +25,7 @@
 | id          | integer   | not null, primary key |
 | name        | varchar   | not null              |
 
-## Messages
+<!-- ## Messages
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -35,4 +33,4 @@
 | meetingId   | text      | foreign key           |
 | sendUserId  | integer   | not null, foreign key |
 | recUserId   | integer   | not null, foreign key |
-* sendUserId, recUserId references Users table
+* sendUserId, recUserId references Users table --!>
