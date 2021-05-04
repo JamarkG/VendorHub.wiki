@@ -12,7 +12,6 @@
 
 ## 2. View own Profile
 - Clicking the Profile button in the navbar renders a modal/div to view and edit profile info
-- Can see list of meeting requests with current status of accepted / not accepted
 
 ## 3. Both Vendors and Buyers can use search bar to search for one another
 - Form will appear on protected home route
@@ -32,7 +31,7 @@
 
 ## 1. Accept/Deny Meeting Requests
 - When viewing Meeting Requests in your private profile, each request has 'Accept' and 'Deny' buttons.
-- After clicking, the status of the message will change accordingly and then show that status in both profiles
+- After clicking, the status of the message will change accordingly and show in both profiles when they view their own profile.
 
 ## 2. Calendly
 
