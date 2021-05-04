@@ -1,4 +1,4 @@
-# Routes that the user can interact with
+# Routes
 
 ## /
 - GET /
@@ -20,6 +20,11 @@
 
 ## /myprofile
 - GET
+- PUT
+
+## /meetings 
+- GET
+- POST
 - PUT
 
 ## /search?=<term/topic>
