@@ -35,5 +35,4 @@
 | meetingId   | text      | foreign key           |
 | sendUserId  | integer   | not null, foreign key |
 | recUserId   | integer   | not null, foreign key |
-
-
+* sendUserId, recUserId references Users table
