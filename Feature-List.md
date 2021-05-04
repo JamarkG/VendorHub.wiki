@@ -14,11 +14,12 @@
 ## 2. View own Profile
 - Clicking the Profile button in the navbar renders a modal/div to view and edit profile info
 
-## 3. Both Vendors and Buyers can use search bar to search for one another
+## 3. Search
+- Both Vendors and Buyers can use a search bar to search for one another
 - Form will appear on protected home route
 - Results will display below on same page with real-time filtering
 
-## 4. Both Vendors and Buyers can click one another's profile to view it
+## 4. Both Vendors and Buyers can click one another's public profile to view it
 - First Last (name)
 - Company Name
 - Summary
