@@ -1,20 +1,13 @@
 # Backend API Routes
 
-## /
-- <code>GET</code> /
+## Authentication
+### <code>GET</code> /api/auth/
+### <code>POST</code> /api/auth/signup
+### <code>POST</code> /api/auth/login
+### <code>PATCH</code> /api/auth/updateprofile
+### <code>PATCH</code> /api/auth/updatemeeting
 
-## /api/signup
-- GET
-- POST
-
-## /api/login
-- GET
-- POST
-
-## /api/profiles/:id
-- GET 
-- POST
-- PUT
-
-## /api/search?=<term>
-- GET
+## Users
+### <code>GET</code> /api/users/
+### <code>GET</code> /api/users/:id
+### <code>POST</code> /api/users/sendMeetingReq
