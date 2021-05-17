@@ -1,3 +1,1 @@
 Welcome to the VendorHub wiki!
-
-VendorHub is a tool for connecting business service buyers with business service providers. A vendor can create a profile, search for prospective buyers of their services, and request a meeting. The prospective buyer can create a profile, search for vendors, and request a meeting to learn more about the offered services. Both vendors and buyers will see any meeting requests in their own profile, and choose to accept or deny the requested meeting. All meeting requests have a message attached to them. 
