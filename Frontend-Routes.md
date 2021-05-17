@@ -1,4 +1,4 @@
-# Routes that the user can interact with
+# Frontend URL Routes
 
 ## /
 ### Unprotected Home page (only unprotected route)
@@ -6,17 +6,10 @@
 - Sign Up button displays modal with signup form
 - Log In button displays a log in form page
 ### Protected Home page
-- This page displays 3 components:
-  - a nav bar
-  - filter form
-  - profile list / search results
-
-## /profiles/:id
-### Modal/hidden div
-- This page displays an individual profile with associated info as a modal on top of the search results. 
-
-## /myprofile
-- Displays a modal with the logged-in user's profile info as editable
-
-## /search?=<term/topic>
-- Displays the search results based on what the user searched, which could be a topic, company name, or word in summary.
+- This page displays:
+  - NavBar
+    - Profile button displays: logged-in user's info as editable and meeting request list
+  - Search Bar
+    - Real-time filters the Public Profiles based on input. 
+  - Public Profiles
+    - Profile's key info and a Send Meeting Request button which displays a modal with message form and submit button. 
