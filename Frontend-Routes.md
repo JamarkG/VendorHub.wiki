@@ -1,6 +1,6 @@
 # Frontend URL Routes
 
-## /
+## <code>/</code>
 ### Unprotected Home page (only unprotected route)
 - This page displays a nav bar (logo, Sign In) & intro component
 - Sign Up button displays modal with signup form
