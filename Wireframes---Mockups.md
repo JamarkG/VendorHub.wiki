@@ -1,4 +1,5 @@
 
 
-![Signup](wikiImages/landingPage.png)
+![Signup](images/landingPage.png)
 
+[[/images/landingPage.png|ALT TEXT]]
