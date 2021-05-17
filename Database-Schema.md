@@ -16,7 +16,7 @@
 | sendUserId  | integer   | not null, foreign key |
 | recUserId   | integer   | not null, foreign key |
 | message     | varchar   | not null              |
-| accepted    | boolean   | not null              |
+| accepted    | boolean   |                       |
 * sendUserId, recUserId references Users table
 <!-- | topicId     | integer   | not null, foreign key | --!>
 <!-- * topicId references Topics table --!>
