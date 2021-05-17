@@ -1,7 +1,7 @@
-# Routes
+# Backend API Routes
 
 ## /
-- GET /
+- <code>GET</code> /
 
 ## /api/signup
 - GET
