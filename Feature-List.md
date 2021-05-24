@@ -1,6 +1,4 @@
-# MVP Feature List
-
-## 1. Auth
+# 1. Auth
 - Both Buyers and Vendors can sign up, log in, and log out, use a demo login, and cannot access any features without logging in.
 - Logging in requires email and password
 - Sign Up Info
@@ -11,31 +9,30 @@
   - Email Address
   - Password
 
-## 2. View own Profile
+# 2. View own Profile
 - Clicking the Profile button in the navbar renders a modal/div to view and edit profile info
 
-## 3. Search
+# 3. Search
 - Both Vendors and Buyers can use a search bar to search for one another
 - Form will appear on protected home route
 - Results will display below on same page with real-time filtering
 
-## 4. Both Vendors and Buyers can click one another's public profile to view it
+# 4. Both Vendors and Buyers can click one another's public profile to view it
 - First Last (name)
 - Company Name
 - Summary
 - Meeting Request Form
 
-## 5. Send/Receive Meeting Requests
+# 5. Send/Receive Meeting Requests
 - When viewing another's profile, user can input message and click 'Request Meeting' to send a meeting request.
 - Meeting Requests are displayed in the user's private profile.
 
-# BONUS Feature List
-
-## 1. Accept/Deny Meeting Requests
+# 1. Accept/Deny Meeting Requests
 - When viewing Meeting Requests in your private profile, each request has 'Accept' and 'Deny' buttons.
 - After clicking, the status of the message will change accordingly and show in both profiles when they view their own profile.
+
 <!--
-## 2. Calendly
+# 2. Calendly
 
 - When accepting meetings, users can select time window(s) to have the meeting. 
 - Users that sent an accepted meeting request will pick an approved time window.
